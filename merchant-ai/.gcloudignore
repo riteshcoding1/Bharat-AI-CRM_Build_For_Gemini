@@ -1,0 +1,18 @@
+.gcloudignore
+.git
+.env*
+.venv
+**/__pycache__
+tests
+*.zip
+
+frontend/node_modules
+frontend/dist
+frontend/test-db.mjs
+
+# Runtime output and local recordings are never deploy inputs.
+*.log
+*.wav
+*.aiff
+*.mp4
+*.mov
